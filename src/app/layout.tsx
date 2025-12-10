@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Clothing Store - Men's & Women's Clothing",
+  title: "Clothing Store - children's & Women's Clothing",
   description: "Discover the latest trends in men's and women's fashion. Shop premium clothing with style.",
 };
 
